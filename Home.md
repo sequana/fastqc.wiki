@@ -1,6 +1,6 @@
 Welcome to the sequana_fastqc wiki!
 
-* [[Examples]]
+* [[Usage and parameters]]
 * [[Check list]]
 * [[Test cases]]
 * [[Troubleshooting]] 
