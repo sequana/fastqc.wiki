@@ -23,4 +23,6 @@ If you do a local run, the last command will execute a snakemake pipeline locall
     cd project1_qc
     sh fastqc.sh
 
+Once done, go to the output directory and open the **summary.html** file. If everything is fine, you can clean up the directory:
 
+    make clean
