@@ -41,7 +41,7 @@ In both cases, once done, go to the output directory and open the **summary.html
 
 # Tune the SLURM options
 
-By default, if the **sbatch** command is found, the pipeline will consider that you are on a SLURM cluster and will set default options for you (e.g. memory of 4bGb). This will be super-seed by the pipeline requirements, which can be found in the file cluster_config.json 
+By default, if the **sbatch** command is found, the pipeline will consider that you are on a SLURM cluster and will set default options for you (e.g. memory of 4Gb). This will be super-seed by the pipeline requirements, which can be found in the file cluster_config.json 
 
 
 # Use more jobs
