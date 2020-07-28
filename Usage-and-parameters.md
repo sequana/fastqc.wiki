@@ -1,5 +1,5 @@
 
-# Classic example:
+# Usage (default)
 
 By default, the pipeline looks for FastQ ending in *.fastq.gz* files in the current directory. Paired or single-end data are handled transparently if your paired data are tag with the R1/R2 strings (see later). 
 
