@@ -8,11 +8,15 @@ By default, the pipeline looks for FastQ ending in *.fastq.gz* files in the curr
 
 This step prepares the pipeline. If everything went well, you should see something like that:
 
-
-
-
-
-follow the instructions to execute the pipeline:
+    INFO   [sequana.pipelines_common]:  Welcome to Sequana pipelines suite (sequana.readthedocs.io)
+    INFO   [sequana.pipelines_common]:  Found 12 files matching your input pattern (*fastq.gz)
+    INFO   [sequana.pipelines_common]:  readtag: _R[12]_
+    INFO   [sequana.pipelines_common]:  Found 6 projects/samples
+    INFO   [sequana.pipelines_common]: Your input data seems to be made of paired reads
+    Once ready execute the script fastqc.sh using
+        cd fastqc; sh fastqc.sh
+    
+Check that the information are correct and follow the instructions to execute the pipeline:
 
     cd fastqc
     sh fastqc.sh
