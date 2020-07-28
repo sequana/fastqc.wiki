@@ -31,9 +31,11 @@ In both cases, once done, go to the output directory and open the **summary.html
 
     make clean
 
-In the **summary.html** file, you entry point looks like in the following image:
+In the **summary.html** file, you entry point looks like in the following image. From there you get a quick overview of the quality of the run. You can find links to individual fastqc report as well as a multiqc report:
 
 ![summary fastqc](https://raw.githubusercontent.com/sequana/sequana_fastqc/master/doc/joss/summary_fastqc.png)
+
+
 
 # Change the input and output directory.
 
