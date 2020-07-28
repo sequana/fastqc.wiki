@@ -6,7 +6,13 @@ By default, the pipeline looks for FastQ ending in *.fastq.gz* files in the curr
     cd data_directory_with_fastq_files
     sequana_fastqc
 
-This step prepares the pipeline. If everything went well, you should follow the instructions to execute the pipeline:
+This step prepares the pipeline. If everything went well, you should see something like that:
+
+
+
+
+
+follow the instructions to execute the pipeline:
 
     cd fastqc
     sh fastqc.sh
@@ -14,7 +20,7 @@ This step prepares the pipeline. If everything went well, you should follow the 
 If you do a local run, the last command will execute a snakemake pipeline locally. If you are on a SLURM cluster, the script *fastqc.sh* should already incorporate the slurm options and you just need to type:
 
     cd fastqc
-    srun -c 1 fastqc.sh  
+    srun -c 1 sh fastqc.sh  
     # or sbatch -c 1 --wrap "sh fastqc.sh"
 
 In both cases, once done, go to the output directory and open the **summary.html** file. If everything is fine, you can clean up the directory as follows:
