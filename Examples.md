@@ -31,6 +31,10 @@ In both cases, once done, go to the output directory and open the **summary.html
 
     make clean
 
+In the **summary.html** file, you entry point looks like in the following image:
+
+![summary fastqc](https://raw.githubusercontent.com/sequana/sequana_fastqc/master/doc/joss/summary_fastqc.png)
+
 # Change the input and output directory.
 
     sequana_fastqc --input ~/data/project1 --output ~/my_fastqc/project1_qc
