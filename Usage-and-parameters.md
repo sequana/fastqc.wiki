@@ -1,9 +1,20 @@
+# Usage
+## Overview
 
-# Usage (default)
+This pipeline takes as input a set of FastQ files from NGS sequencers. It then performs a QC using the well-known fastQC tools. Since this is multi-sample, the tool MultiQC is then applied. Finally, we create a summary file (summary.json) and a summary HTML (summary.html) ready to use.
 
-By default, the pipeline looks for FastQ ending in *.fastq.gz* files in the current directory. Paired or single-end data are handled transparently if your paired data are tag with the R1/R2 strings (see later). 
+## Basic usage
 
-    cd data_directory_with_fastq_files
+By default, the pipeline looks for FastQ ending in *.fastq.gz* files in the current directory. Paired or single-end data are handled transparently if your paired data are tagged with the R1/R2 strings (see later for other cases). 
+
+If you are in a hurry, go to the directory that contains your file and type:
+
+    sequana_fastqc  --run 
+
+and wait and seee. On a test file, this should take less than a minute with a few samples. We recommend to go in 3 steps though.
+
+First, prepare the pipeline without the *--run** option:
+
     sequana_fastqc
 
 This step prepares the pipeline. If everything went well, you should see something like that:
@@ -16,9 +27,12 @@ This step prepares the pipeline. If everything went well, you should see somethi
     Once ready execute the script fastqc.sh using
         cd fastqc; sh fastqc.sh
     
-Check that the information are correct and follow the instructions to execute the pipeline:
+Second, check that the information are correct. In particular go into the **fastqc** directory and check the content of the **config.yaml** file. 
 
     cd fastqc
+
+finally, execute the pipeline:
+
     sh fastqc.sh
 
 If you do a local run, the last command will execute a snakemake pipeline locally. If you are on a SLURM cluster, the script *fastqc.sh* should already incorporate the slurm options and you just need to type:
@@ -37,7 +51,7 @@ In the **summary.html** file, you entry point looks like in the following image.
 
 
 
-# Change the input and output directory.
+## Change the input and output directory.
 
     sequana_fastqc --input ~/data/project1 --output ~/my_fastqc/project1_qc
     cd project1_qc
@@ -45,12 +59,12 @@ In the **summary.html** file, you entry point looks like in the following image.
 
 
 
-# Tune the SLURM options
+## Tune the SLURM options
 
 By default, if the **sbatch** command is found, the pipeline will consider that you are on a SLURM cluster and will set default options for you (e.g. memory of 4Gb). This will be super-seed by the pipeline requirements, which can be found in the file cluster_config.json 
 
 
-# Use more jobs
+## Use more jobs
 
 By default, locally we will use 4 jobs. On a cluster, we define the number of jobs to 40. If you wish to use more, just use the --jobs options when initialising the pipeline:
 
