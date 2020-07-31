@@ -1,4 +1,11 @@
-# RNA-seq N's present in large proportions
+# Virome B2888
+
+coming soon. This is a DNA case where ACGT fluctuates a lot. Lot of adapters content as well. 
+
+
+
+
+# RNA-seq N's present in large proportions (B3353)
 
 Once a fastqc (and multiqc) is available, we usually look at the quality plot. Those tools provide a green/orange/red light indicating no warning/warning/error status. In this RNA-seq experiment with 6 samples, we got a per base sequence quality plot showing a drop of quality from position 0 to 40, which is pronounced in one of the sample. We have the feeling that one sample is totally wrong since the quality is below 20 at the beginning of all reads. 
 
