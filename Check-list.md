@@ -1,6 +1,7 @@
 # Before launching the pipeline
 
-1. check the content of the script **fastqc.sh**, especially on a SLURM cluster to check the slurm options. 
+1. check the message on the screen. You should see the number of samples, check wether the pipeline see them as single-end data or paired data.
+2. check the content of the script **fastqc.sh**, especially on a SLURM cluster to check the slurm options. 
 
 # After the pipeline has finished:
 
