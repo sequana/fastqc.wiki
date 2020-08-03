@@ -57,6 +57,19 @@ In the **summary.html** file, you entry point looks like in the following image.
     cd project1_qc
     sh fastqc.sh
 
+## What about non R1/R2 tag ?
+
+If the paired data are recognised by another pattern, you may use the --input-readtag option.
+By default this option is set to **_R[12]_** meaning consider the string _R1_ and _R2_ as the strings 
+to recognised a paired of FastQ files. If your filenames are sample_1.fq.gz and sample_2.fq.gz then use 
+
+    --input-pattern "_[12]." 
+
+Note the dot at the end and the quotes. The dot allows you to differentiate a filename where _1 is present in the sample name.
+
+
+
+
 
 
 ## Tune the SLURM options
