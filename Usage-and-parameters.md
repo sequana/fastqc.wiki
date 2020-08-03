@@ -11,7 +11,7 @@ If you are in a hurry, go to the directory that contains your file and type:
 
     sequana_fastqc  --run 
 
-and wait and seee. On a test file, this should take less than a minute with a few samples. We recommend to go in 3 steps though.
+and wait and see. On a test file, this should take less than a minute with a few samples. We recommend to go in 3 steps though.
 
 First, prepare the pipeline without the *--run* option:
 
