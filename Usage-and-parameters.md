@@ -61,7 +61,7 @@ In the **summary.html** file, you entry point looks like in the following image.
 
 If the paired data are recognised by another pattern, you may use the --input-readtag option.
 By default this option is set to **_R[12]_** meaning consider the string _R1_ and _R2_ as the strings 
-to recognised a paired of FastQ files. If your filenames are sample_1.fq.gz and sample_2.fq.gz then use 
+to recognise a paired of FastQ files. If your filenames are sample_1.fq.gz and sample_2.fq.gz then use 
 
     --input-pattern "_[12]." 
 
