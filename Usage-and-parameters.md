@@ -49,6 +49,7 @@ In the **summary.html** file, you entry point looks like in the following image.
 
 ![summary fastqc](https://raw.githubusercontent.com/sequana/sequana_fastqc/master/doc/joss/summary_fastqc.png)
 
+Here is a full [HTML example](https://biomics.pasteur.fr/drylab/sequana/sequana_fastqc/summary.html)
 
 
 ## Change the input and output directory.
