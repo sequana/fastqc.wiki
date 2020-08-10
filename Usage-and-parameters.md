@@ -1,7 +1,7 @@
 # Usage
 ## Overview
 
-This pipeline takes as input a set of FastQ files from NGS sequencers. It then performs a QC using the well-known fastQC tools. Since this is multi-sample, the tool MultiQC is then applied. Finally, we create a summary file (summary.json) and a summary HTML (summary.html) ready to use.
+This pipeline takes as input a set of FastQ files from NGS sequencers. It then performs a QC using the well-known FastQC tools. Since this is multi-samples analysis, the tool MultiQC is then applied. Finally, we create a summary file (summary.json) and a summary HTML (summary.html) ready to use.
 
 ## Basic usage
 
