@@ -5,13 +5,13 @@ This pipeline takes as input a set of FastQ files from NGS sequencers. It then p
 
 ## Basic usage
 
-By default, the pipeline looks for FastQ ending in *.fastq.gz* files in the current directory. Paired or single-end data are handled transparently if your paired data are tagged with the R1/R2 strings (see later for other cases). 
+By default, the pipeline looks for FastQ files ending in *.fastq.gz* files in the current directory. Paired or single-end data are handled transparently if your paired data are tagged with the R1/R2 strings (see later for other cases). 
 
 If you are in a hurry, go to the directory that contains your file and type:
 
     sequana_fastqc  --run 
 
-and wait and see. On a test file, this should take less than a minute with a few samples. We recommend to go in 3 steps though.
+and wait and see. Depending on the size and number of you input data sets, it may take time. On a test file, this should take less than a minute with a few samples. We recommend to go in 3 steps though.
 
 First, prepare the pipeline without the *--run* option:
 
@@ -31,11 +31,11 @@ Second, check that the information are correct. In particular go into the **fast
 
     cd fastqc
 
-finally, execute the pipeline:
+finally, on a local computer, execute the pipeline as follows:
 
     sh fastqc.sh
 
-If you do a local run, the last command will execute a snakemake pipeline locally. If you are on a SLURM cluster, the script *fastqc.sh* should already incorporate the slurm options and you just need to type:
+This command executes a snakemake pipeline locally. If you are on a SLURM cluster, the script *fastqc.sh* should already incorporate the slurm options. If so, run the script as follows:
 
     cd fastqc
     srun -c 1 sh fastqc.sh  
@@ -45,7 +45,7 @@ In both cases, once done, go to the output directory and open the **summary.html
 
     make clean
 
-In the **summary.html** file, you entry point looks like in the following image. From there you get a quick overview of the quality of the run. You can find links to individual fastqc report as well as a multiqc report:
+In the **summary.html** file, you entry point looks like in the following image. From there you get a quick overview of the quality of the run. You can find links to individual FastQC reports as well as a MultiQC report:
 
 ![summary fastqc](https://raw.githubusercontent.com/sequana/sequana_fastqc/master/doc/joss/summary_fastqc.png)
 
