@@ -2,7 +2,7 @@
 
 coming soon. This is a DNA case where ACGT fluctuates a lot. Lot of adapters content as well. 
 
-
+![](https://raw.githubusercontent.com/sequana/sequana_fastqc/master/doc/wiki/AREMPLIR.png)
 
 
 # RNA-seq N's present in large proportions (B3353)
