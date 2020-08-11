@@ -2,7 +2,16 @@ We present a couple of examples to emphasize the fact that the FastQC plots shou
 
 Authors: Thomas Cokelaer, Laure Lemee
 
-##  per-base sequence content
+## GC plot exhibiting non-normal and non-similar shapes
+
+
+
+|      phage                         |              streptococcus                        |
+:-----------------------------------:|:--------------------------------------------------:
+|  ![](https://tinyurl.com/yxjerf6v) |   ![](https://tinyurl.com/y4lcezdu)               |
+
+
+##  non-constant per-base sequence content
 
 The per-base sequence content plot shows the percentage of each of the four normal DNA bases on the y-axis at each base position. 
  FastQC reports warning if difference between the ACGT > 10% in any position and an error if greater than 20%. Here below, we have two genomes from the same library and the left and right are quite different. In the left hand side, FastQC reports a good run. Indeed, the ACGT content are constant along the read position. This is what is expected for a long genome (here 22Mb). In the right
