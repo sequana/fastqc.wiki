@@ -2,7 +2,13 @@
 
 coming soon. This is a DNA case where ACGT fluctuates a lot. Lot of adapters content as well. 
 
-![](https://raw.githubusercontent.com/sequana/sequana_fastqc/master/doc/wiki/AREMPLIR.png)
+|       Plasmoidum                          |              Virome                              |
+:------------------------------------------:|:--------------------------------------------------:
+|    ![](https://tinyurl.com/y4xrwva8)    |   ![](https://tinyurl.com/yyqeaou7)|
+|  ![](https://tinyurl.com/y69yhjuu)        | ![](https://tinyurl.com/y5ct35ce)                  |
+|   ![](https://tinyurl.com/y6l7kcfv)    |   ![](https://tinyurl.com/y3vfa3xz)   |
+
+
 
 
 # RNA-seq N's present in large proportions (B3353)
