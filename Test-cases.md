@@ -13,6 +13,14 @@ In the right hand side, FastQC reports an error. Yet, as shown below the quality
 |   ![](https://tinyurl.com/y6l7kcfv)    |   ![](https://tinyurl.com/y3vfa3xz)   |
 
 
+Here is another example where fastQC will report an error whereas the run is perfectly fine. This concern a 16S library and here again due 
+to the short length of the reads and diversity of genomes, the ACGT line are not straight nor random
+
+<p align="center">
+<img src="https://github.com/sequana/sequana_fastqc/blob/master/doc/wiki/B1770_micrbiot16S_per_base_sequence_content.png"
+alt="16s acgt content" width="50%">
+</p>
+
 
 
 # RNA-seq N's present in large proportions
