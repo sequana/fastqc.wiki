@@ -1,5 +1,7 @@
 We present a couple of examples to emphasize the fact that the FastQC plots should be interpreted with case. 
 
+Authors: Thomas Cokelaer, Laure Lemee
+
 ##  per-base sequence content
 
 The per-base sequence content plot shows the percentage of each of the four normal DNA bases on the y-axis at each base position. 
