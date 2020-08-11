@@ -8,7 +8,7 @@ The per-base sequence content plot shows the percentage of each of the four norm
  FastQC reports warning if difference between the ACGT > 10% in any position and an error if greater than 20%. Here below, we have two genomes from the same library and the left and right are quite different. In the left hand side, FastQC reports a good run. Indeed, the ACGT content are constant along the read position. This is what is expected for a long genome (here 22Mb). In the right
 In the right hand side, FastQC reports an error. Yet, as shown below the quality is even better (Phread Score >35). In fact there is nothing wrong here. The sequence genome is just short and therefore lack diversity when computing this kind of plot. 
 
-|       Plasmoidum                          |              Virome                              |
+|       Plasmodium                          |              Virome                              |
 :------------------------------------------:|:--------------------------------------------------:
 |    ![](https://tinyurl.com/y4xrwva8)    |   ![](https://tinyurl.com/yyqeaou7)|
 |  ![](https://tinyurl.com/y69yhjuu)        | ![](https://tinyurl.com/y5ct35ce)                  |
