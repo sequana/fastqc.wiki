@@ -29,7 +29,7 @@ The GC plot (see below) show the average GC content of the reads for each sample
 
 The per-base sequence content plot shows the percentage of each of the four normal DNA bases on the y-axis at each base position. 
  FastQC reports warning if the difference between the ACGT > 10% in any position and an error if greater than 20%. Here below, we have two genomes from the same library and the left and right are quite different. In the left-hand side, FastQC reports a good run. Indeed, the ACGT content is constant along the read position. This is what is expected for a long genome (here 22Mb). In the right
-In the right-hand side, FastQC reports an error. Yet, as shown below the quality is even better (Phread Score >35). In fact, there is nothing wrong here. The sequenced genome is just short and therefore lack diversity when computing this kind of plot. 
+In the right-hand side, FastQC reports an error. Yet, as shown below the quality is even better (Phred Score >35). In fact, there is nothing wrong here. The sequenced genome is just short and therefore lack diversity when computing this kind of plot. 
 
 |       Plasmodium                          |              Virome                              |
 :------------------------------------------:|:--------------------------------------------------:
@@ -51,6 +51,8 @@ alt="16s acgt content" width="50%">
 # RNA-seq N's present in large proportions
 
 Once a fastqc (and multiqc) is available, we usually look at the quality plot. Those tools provide a green/orange/red light indicating no warning/warning/error status. In this RNA-seq experiment with 6 samples, we got a per base sequence quality plot showing a drop of quality from position 0 to 40, which is pronounced in one of the samples. We have the feeling that one sample is totally wrong since the quality is below 20 at the beginning of all reads. 
+
+
 
 ![](https://raw.githubusercontent.com/sequana/sequana_fastqc/master/doc/wiki/B3353_multiqc_per_base_sequence_quality_plot.png)
 
