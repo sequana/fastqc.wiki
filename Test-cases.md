@@ -7,6 +7,8 @@ Authors: Thomas Cokelaer, Laure Lemee
 
 
 
+![](https://tinyurl.com/yyr83uzp)
+
 
 ## GC plot exhibiting non-normal and non-similar shapes
 
