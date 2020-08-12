@@ -2,6 +2,12 @@ We present some examples to emphasize the fact that the FastQC plots should be i
 
 Authors: Thomas Cokelaer, Laure Lemee
 
+
+## interpretation of the *per_base_sequence_quality*
+
+
+
+
 ## GC plot exhibiting non-normal and non-similar shapes
 
 The GC plot (see below) show the average GC content of the reads for each sample. In genomics, if a long genome is sequenced and there is no contamination you should see the type of plot in the right-hand side. The mean of the curve gives you the mean-GC content that should match the known GC content of the genome being sequenced; In the left-hand side, although an error is reported by FastQC, this is the typical kind of plots you will see in metagenomics or when the library is a mixed of small genomes (like here).
