@@ -7,7 +7,11 @@ Authors: Thomas Cokelaer, Laure Lemee
 
 
 
-![](https://tinyurl.com/yyr83uzp)
+
+|      per base quality                         per sequence quality score|
+:-----------------------------------:|:--------------------------------------------------:
+|  ![](https://tinyurl.com/yyr83uzp) |   ![](https://tinyurl.com/yxh4nypa)               |
+
 
 
 ## GC plot exhibiting non-normal and non-similar shapes
