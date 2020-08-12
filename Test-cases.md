@@ -8,7 +8,7 @@ Authors: Thomas Cokelaer, Laure Lemee
 
 
 
-|      per base quality                         per sequence quality score|
+|      per base quality               |          per sequence quality score|
 :-----------------------------------:|:--------------------------------------------------:
 |  ![](https://tinyurl.com/yyr83uzp) |   ![](https://tinyurl.com/yxh4nypa)               |
 
