@@ -3,8 +3,9 @@ We present some examples to emphasize the fact that the FastQC plots should be i
 Authors: Thomas Cokelaer, Laure Lemee
 
 
-## interpretation of the *per_base_sequence_quality*
+## interpretation of the *per base sequence quality* and *per sequence quality score* plots
 
+Those two plots convey very similar information. The left hand side is the most standard plot use to access quality of a run. It gives the average quality at a given position across all sequences. If some sequences have bad quality compared to the other, we will not see them. The plot in the right-hand side would provide that information. Indeed here, this is the histogram of the average quality of all sequences. For example if 10% of sequencse have a quality of 30 and others have a quality of 35, we should see a bimodal distribution indicating a possible drop of quality during the run. 
 
 
 
