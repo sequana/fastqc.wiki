@@ -3,7 +3,6 @@
 When you prepare the pipeline, a few information are printed on the screen. Check for:
 
 1. the number of samples (should be >0)
-2. It is single-end data or paired data. Does the message agree with your expectation ?
 2. check the content of the script **fastqc.sh**, especially on a SLURM cluster to check the slurm options. 
 
 # After the pipeline has finished:
